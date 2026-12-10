@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140.8" height="444" viewBox="0 0 1140.8 444" font-family="'Cascadia Mono','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<rect width="1140.8" height="444" rx="10" fill="#1a1b26"/>
+<rect width="1140.8" height="34" rx="10" fill="#16161e"/><rect y="24" width="1140.8" height="10" fill="#16161e"/>
+<circle cx="20" cy="17" r="6" fill="#f7768e"/><circle cx="40" cy="17" r="6" fill="#e0af68"/><circle cx="60" cy="17" r="6" fill="#9ece6a"/>
+<text x="570.4" y="22" fill="#565f89" text-anchor="middle" font-size="13">track  (enter)</text>
+<rect x="24.4" y="68.0" width="75.6" height="18" fill="#7aa2f7"/>
+<rect x="1007.2" y="68.0" width="100.8" height="18" fill="#e0af68"/>
+<rect x="125.2" y="140.0" width="67.2" height="18" fill="#7aa2f7"/>
+<rect x="24.4" y="248.0" width="260.4" height="18" fill="#292e42"/>
+<rect x="284.8" y="248.0" width="67.2" height="18" fill="#7dcfff"/>
+<rect x="352.0" y="248.0" width="277.2" height="18" fill="#292e42"/>
+<rect x="24.4" y="410.0" width="42.0" height="18" fill="#8c96c4"/>
+<rect x="125.2" y="410.0" width="58.8" height="18" fill="#8c96c4"/>
+<rect x="268.0" y="410.0" width="25.2" height="18" fill="#8c96c4"/>
+<rect x="385.6" y="410.0" width="25.2" height="18" fill="#8c96c4"/>
+<rect x="469.6" y="410.0" width="25.2" height="18" fill="#8c96c4"/>
+<rect x="570.4" y="410.0" width="25.2" height="18" fill="#8c96c4"/>
+<rect x="671.2" y="410.0" width="25.2" height="18" fill="#8c96c4"/>
+<path d="M24.4 59H24.4Q20.2 59 20.2 63.2V68" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M24.4 59H1116.4" stroke="#3b4261" stroke-width="1.4"/>
+<path d="M1116.4 59H1116.4Q1120.6000000000001 59 1120.6000000000001 63.2V68" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 68V86" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="32.8" y="81.0" fill="#16161e" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⎇ track</text>
+<text x="116.8" y="81.0" fill="#565f89" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">repo</text>
+<text x="158.8" y="81.0" fill="#c0caf5" font-weight="bold" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">acme-shop</text>
+<text x="251.2" y="81.0" fill="#565f89" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">·  worktree</text>
+<text x="352.0" y="81.0" fill="#8c96c4" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D:/demo/wt-invoice</text>
+<text x="520.0" y="81.0" fill="#565f89" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">·  target</text>
+<text x="604.0" y="81.0" fill="#7dcfff" font-weight="bold" textLength="184.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">feature/invoice-export</text>
+<text x="956.8" y="81.0" fill="#565f89" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">chain</text>
+<text x="1015.6" y="81.0" fill="#16161e" font-weight="bold" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">~ inferred</text>
+<path d="M1120.6000000000001 68V86" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 86V90.8Q20.2 95 24.4 95H24.4" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M24.4 95H1116.4" stroke="#3b4261" stroke-width="1.4"/>
+<path d="M1120.6000000000001 86V90.8Q1120.6000000000001 95 1116.4 95H1116.4" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M24.4 113H24.4Q20.2 113 20.2 117.2V122" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<text x="32.8" y="117.0" fill="#7aa2f7" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lineage</text>
+<path d="M100.0 113H629.2" stroke="#7aa2f7" stroke-width="1.4"/>
+<path d="M629.2 113H629.2Q633.4000000000001 113 633.4000000000001 117.2V122" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M646 113H646.0000000000001Q641.8000000000001 113 641.8000000000001 117.2V122" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="654.4" y="117.0" fill="#7dcfff" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">commits</text>
+<path d="M721.6 113H1116.4" stroke="#3b4261" stroke-width="1.4"/>
+<path d="M1116.4 113H1116.4Q1120.6000000000001 113 1120.6000000000001 117.2V122" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 122V140" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 122V140" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 122V140" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="654.4" y="135.0" fill="#8c96c4" textLength="403.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2 commit(s) on feature/invoice-export but not on</text>
+<path d="M1120.6000000000001 122V140" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 140V158" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<text x="41.2" y="153.0" fill="#7aa2f7" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">◉</text>
+<text x="58.0" y="153.0" fill="#7aa2f7" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">develop</text>
+<text x="133.6" y="153.0" fill="#16161e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SOURCE</text>
+<path d="M633.4000000000001 140V158" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 140V158" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="646.0" y="153.0" fill="#8c96c4" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">feature/payments</text>
+<path d="M1120.6000000000001 140V158" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 158V176" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M45.400000000000006 158V176" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 158V176" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 158V176" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 158V176" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 176V194" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M45.400000000000006 176V180.8Q45.400000000000006 185 49.60000000000001 185H49.6" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M49.6 185H58.0" stroke="#7aa2f7" stroke-width="1.4"/>
+<path d="M58 185H58Q62.2 185 62.2 189.2V194" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<text x="83.2" y="189.0" fill="#8c96c4" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⑂ 4095b57</text>
+<text x="167.2" y="189.0" fill="#565f89" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">· 6d ago</text>
+<text x="251.2" y="189.0" fill="#9ece6a" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✔ recorded</text>
+<path d="M633.4000000000001 176V194" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 176V194" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="654.4" y="189.0" fill="#7dcfff" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">12a1806</text>
+<text x="721.6" y="189.0" fill="#c0caf5" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">invoices: pdf layout</text>
+<text x="906.4" y="189.0" fill="#565f89" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ana · 2h ago</text>
+<path d="M1120.6000000000001 176V194" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 194V212" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<text x="58.0" y="207.0" fill="#bb9af7" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">◉</text>
+<text x="74.8" y="207.0" fill="#bb9af7" font-weight="bold" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">feature/payments</text>
+<text x="226.0" y="207.0" fill="#9ece6a" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↑3</text>
+<text x="251.2" y="207.0" fill="#e0af68" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↓1</text>
+<path d="M633.4000000000001 194V212" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 194V212" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="654.4" y="207.0" fill="#7dcfff" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">d9a822a</text>
+<text x="721.6" y="207.0" fill="#c0caf5" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">invoices: export as csv</text>
+<text x="931.6" y="207.0" fill="#565f89" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ana · 6h ago</text>
+<path d="M1120.6000000000001 194V212" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 212V230" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M62.2 212V230" stroke="#bb9af7" stroke-width="1.4" fill="none" stroke-dasharray="2.5 2"/>
+<path d="M633.4000000000001 212V230" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 212V230" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 212V230" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 230V248" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M62.2 230V234.8Q62.2 239 66.4 239H66.4" stroke="#bb9af7" stroke-width="1.4" fill="none"/>
+<path d="M66.4 239H74.8" stroke="#bb9af7" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<path d="M74.80000000000001 239H74.80000000000001Q79.00000000000001 239 79.00000000000001 243.2V248" stroke="#bb9af7" stroke-width="1.4" fill="none"/>
+<text x="100.0" y="243.0" fill="#8c96c4" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⑂ 02a6adc</text>
+<text x="184.0" y="243.0" fill="#565f89" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">· 1d ago</text>
+<text x="268.0" y="243.0" fill="#e0af68" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">~ inferred</text>
+<path d="M633.4000000000001 230V248" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 230V248" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 230V248" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 248V266" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<rect x="24.4" y="248" width="4.2" height="18" fill="#7dcfff"/>
+<text x="74.8" y="261.0" fill="#7dcfff" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">◆</text>
+<text x="91.6" y="261.0" fill="#7dcfff" font-weight="bold" textLength="184.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">feature/invoice-export</text>
+<text x="293.2" y="261.0" fill="#16161e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">TARGET</text>
+<text x="360.4" y="261.0" fill="#9ece6a" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">HEAD</text>
+<text x="410.8" y="261.0" fill="#9ece6a" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↑2</text>
+<text x="436.0" y="261.0" fill="#e0af68" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↓0</text>
+<text x="469.6" y="261.0" fill="#565f89" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⌂ D:/demo/wt-invoic</text>
+<path d="M633.4000000000001 248V266" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 248V266" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 248V266" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 266V284" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 266V284" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 266V284" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 266V284" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 284V302" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 284V302" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 284V302" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 284V302" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 302V320" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 302V320" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 302V320" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 302V320" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 320V338" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 320V338" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 320V338" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 320V338" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 338V356" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 338V356" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 338V356" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 338V356" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 356V374" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 356V374" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 356V374" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 356V374" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 374V392" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M633.4000000000001 374V392" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 374V392" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M1120.6000000000001 374V392" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M20.2 392V396.8Q20.2 401 24.4 401H24.4" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M24.4 401H377.2" stroke="#7aa2f7" stroke-width="1.4"/>
+<text x="385.6" y="405.0" fill="#565f89" textLength="235.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3 branches · source → target</text>
+<path d="M633.4000000000001 392V396.8Q633.4000000000001 401 629.2 401H629.2" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M641.8000000000001 392V396.8Q641.8000000000001 401 646.0000000000001 401H646" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<path d="M646.0 401H1116.4" stroke="#3b4261" stroke-width="1.4"/>
+<path d="M1120.6000000000001 392V396.8Q1120.6000000000001 401 1116.4 401H1116.4" stroke="#3b4261" stroke-width="1.4" fill="none"/>
+<text x="32.8" y="423.0" fill="#16161e" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">j/k</text>
+<text x="74.8" y="423.0" fill="#565f89" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">move</text>
+<text x="133.6" y="423.0" fill="#16161e" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">enter</text>
+<text x="192.4" y="423.0" fill="#565f89" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">commits</text>
+<text x="276.4" y="423.0" fill="#16161e" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">d</text>
+<text x="301.6" y="423.0" fill="#565f89" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">diffstat</text>
+<text x="394.0" y="423.0" fill="#16161e" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">y</text>
+<text x="419.2" y="423.0" fill="#565f89" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">copy</text>
+<text x="478.0" y="423.0" fill="#16161e" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">c</text>
+<text x="503.2" y="423.0" fill="#565f89" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">config</text>
+<text x="578.8" y="423.0" fill="#16161e" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">r</text>
+<text x="604.0" y="423.0" fill="#565f89" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">reload</text>
+<text x="679.6" y="423.0" fill="#16161e" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">q</text>
+<text x="704.8" y="423.0" fill="#565f89" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">quit</text>
+</svg>

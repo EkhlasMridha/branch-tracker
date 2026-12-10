@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930.8000000000001" height="264" viewBox="0 0 930.8000000000001 264" font-family="'Cascadia Mono','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<rect width="930.8000000000001" height="264" rx="10" fill="#1a1b26"/>
+<rect width="930.8000000000001" height="34" rx="10" fill="#16161e"/><rect y="24" width="930.8000000000001" height="10" fill="#16161e"/>
+<circle cx="20" cy="17" r="6" fill="#f7768e"/><circle cx="40" cy="17" r="6" fill="#e0af68"/><circle cx="60" cy="17" r="6" fill="#9ece6a"/>
+<text x="465.40000000000003" y="22" fill="#565f89" text-anchor="middle" font-size="13">track --plain</text>
+<rect x="91.6" y="140.0" width="67.2" height="18" fill="#7aa2f7"/>
+<rect x="234.4" y="194.0" width="67.2" height="18" fill="#bb9af7"/>
+<text x="24.4" y="81.0" fill="#9ece6a" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$</text>
+<text x="41.2" y="81.0" fill="#c0caf5" textLength="277.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">track origin/fix/rounding --plain</text>
+<text x="16.0" y="117.0" fill="#8c96c4" textLength="352.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⎇ acme-shop  ·  target origin/fix/rounding</text>
+<text x="32.8" y="153.0" fill="#7aa2f7" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">◉</text>
+<text x="49.6" y="153.0" fill="#7aa2f7" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">main</text>
+<text x="100.0" y="153.0" fill="#16161e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SOURCE</text>
+<text x="167.2" y="153.0" fill="#9ece6a" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">HEAD</text>
+<text x="217.6" y="153.0" fill="#565f89" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⌂ D:/demo/acme-shop</text>
+<path d="M37 158V176" stroke="#7aa2f7" stroke-width="1.4" fill="none" stroke-dasharray="2.5 2"/>
+<path d="M37 176V180.8Q37 185 41.2 185H41.199999999999996" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<path d="M41.2 185H49.6" stroke="#7aa2f7" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+<path d="M49.6 185H49.6Q53.800000000000004 185 53.800000000000004 189.2V194" stroke="#7aa2f7" stroke-width="1.4" fill="none"/>
+<text x="74.8" y="189.0" fill="#8c96c4" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">⑂ 59087fe</text>
+<text x="158.8" y="189.0" fill="#565f89" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">· 2d ago</text>
+<text x="242.8" y="189.0" fill="#e0af68" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">~ inferred</text>
+<text x="49.6" y="207.0" fill="#bb9af7" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">◆</text>
+<text x="66.4" y="207.0" fill="#bb9af7" font-weight="bold" font-style="italic" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">origin/fix/rounding</text>
+<text x="242.8" y="207.0" fill="#16161e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">TARGET</text>
+<text x="318.4" y="207.0" fill="#9ece6a" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↑1</text>
+<text x="343.6" y="207.0" fill="#e0af68" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↓0</text>
+<text x="32.8" y="243.0" fill="#565f89" textLength="882.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">origin/fix/rounding &lt;- main: history: 1 commit(s) on origin/fix/rounding are not on main (closest branch)</text>
+</svg>
